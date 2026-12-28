@@ -26,3 +26,8 @@ The goal of this project is to simulate a corporate-grade end-to-end data analyt
    ```bash
    git clone [https://github.com/codewithvivek98/customer-shopping-behavior-analytics.git](https://github.com/codewithvivek98/customer-shopping-behavior-analytics.git)
    cd customer-shopping-behavior-analytics
+
+
+👨‍💻 About the Author
+
+I'm Vivek Kumar Soni, an aspiring Data Analyst passionate about solving real-world business problems with Python, SQL, and Power BI. I focus on building clean, end-to-end data pipelines and dashboards that make insights easy to understand and act on.
